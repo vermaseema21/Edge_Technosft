@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Global body styles */
+body {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400; /* Use any valid weight like 400 (normal), 500, 600, etc. */
+  font-style: normal;
+  font-optical-sizing: auto;
+  scroll-behavior: smooth;
+}
